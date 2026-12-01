@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import {
   allProjects,
   certifications,
-  currentPosition,
+  latestPosition,
   education,
   featuredSkills,
   formatPeriod,
@@ -102,9 +102,9 @@ const AboutSection = () => {
         </Reveal>
 
         <RevealGroup as="dl" className={styles.facts}>
-          <Fact index={0} label={t.about.currentRole}>
-            {currentPosition.role[language]} · {currentPosition.company}
-            <small>{formatPeriod(currentPosition.period, language)}</small>
+          <Fact index={0} label={t.about.latestRole}>
+            {latestPosition.role[language]} · {latestPosition.company}
+            <small>{formatPeriod(latestPosition.period, language)}</small>
           </Fact>
           <Fact index={1} label={t.about.location}>
             {profile.location[language]}

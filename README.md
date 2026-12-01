@@ -1,6 +1,6 @@
 # Portfólio — Giovanny Lino
 
-Portfólio pessoal de **Giovanny Lino**, Service Provider Analyst na Logicalis e estudante de Ciência da Computação (USCS), com foco em DevOps, SRE e automação de infraestrutura.
+Portfólio pessoal de **Giovanny Lino**, desenvolvedor e engenheiro de software e estudante de Ciência da Computação (USCS), com experiência em DevOps, SRE, automação de infraestrutura e IA.
 
 🔗 **[giovannylino.vercel.app](https://giovannylino.vercel.app)**
 

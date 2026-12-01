@@ -23,7 +23,7 @@ export const launcherCopy = {
     dismissTeaser: "Dispensar sugestão",
     teasers: {
       top: { text: "Oi! Sou o Gio.AI. Quer um resumo do Giovanny em 30 segundos?", question: "Me dá um resumo rápido do Giovanny?" },
-      about: { text: "Quer saber o que o Giovanny faz na Logicalis?", question: "O que o Giovanny faz na Logicalis?" },
+      about: { text: "Quer saber com quais linguagens o Giovanny programa?", question: "Com quais linguagens o Giovanny programa?" },
       skills: { text: "Pergunte onde ele usou qualquer tecnologia daqui.", question: "Onde ele usou LLMs e agentes de IA?" },
       experience: { text: "Pergunte como ele usa automação no dia a dia.", question: "Como ele usa automação no trabalho?" },
       projects: { text: "Quer saber como eu funciono por dentro? Sou um agente de IA.", question: "Como funciona o Gio.AI?" },
@@ -42,7 +42,7 @@ export const launcherCopy = {
     dismissTeaser: "Dismiss suggestion",
     teasers: {
       top: { text: "Hi! I'm Gio.AI. Want a 30-second summary of Giovanny?", question: "Can you give me a quick summary of Giovanny?" },
-      about: { text: "Curious what Giovanny does at Logicalis?", question: "What does Giovanny do at Logicalis?" },
+      about: { text: "Curious which languages Giovanny codes in?", question: "Which programming languages does Giovanny use?" },
       skills: { text: "Ask where he used any technology here.", question: "Where did he use LLMs and AI agents?" },
       experience: { text: "Ask how he uses automation day to day.", question: "How does he use automation at work?" },
       projects: { text: "Curious how I work inside? I'm an AI agent.", question: "How does Gio.AI work?" },
@@ -61,7 +61,7 @@ export const launcherCopy = {
     dismissTeaser: "Descartar sugerencia",
     teasers: {
       top: { text: "¡Hola! Soy Gio.AI. ¿Quieres un resumen de Giovanny en 30 segundos?", question: "¿Me das un resumen rápido de Giovanny?" },
-      about: { text: "¿Quieres saber qué hace Giovanny en Logicalis?", question: "¿Qué hace Giovanny en Logicalis?" },
+      about: { text: "¿Quieres saber con qué lenguajes programa Giovanny?", question: "¿Con qué lenguajes programa Giovanny?" },
       skills: { text: "Pregunta dónde usó cualquier tecnología de aquí.", question: "¿Dónde usó LLMs y agentes de IA?" },
       experience: { text: "Pregunta cómo usa la automatización en el día a día.", question: "¿Cómo usa la automatización en el trabajo?" },
       projects: { text: "¿Quieres saber cómo funciono por dentro? Soy un agente de IA.", question: "¿Cómo funciona Gio.AI?" },

@@ -31,7 +31,7 @@ describe("ChatWidget", () => {
     renderWidget();
     expect(screen.getByRole("dialog", { name: /Gio\.AI/ })).toBeInTheDocument();
     expect(screen.getByText(/this portfolio's assistant/)).toBeInTheDocument();
-    expect(screen.getByRole("button", { name: "What does he do at Logicalis?" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Which programming languages does he use?" })).toBeInTheDocument();
   });
 
   it("starts the guided tour: closes the panel and shows the tour card", () => {
@@ -94,7 +94,7 @@ describe("ChatWidget", () => {
   it("restores the previous conversation from localStorage", async () => {
     script.events = [{ type: "text", delta: "Saved answer" }, { type: "done" }];
     const first = renderWidget();
-    fireEvent.click(screen.getByRole("button", { name: "What does he do at Logicalis?" }));
+    fireEvent.click(screen.getByRole("button", { name: "Which programming languages does he use?" }));
     await screen.findByText("Saved answer");
     first.unmount();
 

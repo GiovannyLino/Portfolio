@@ -20,8 +20,8 @@ describe("buildTour", () => {
 
   it("takes its facts from the knowledge base", () => {
     const [about, experience, , , education] = buildTour("pt");
-    expect(about.text).toContain("Service Provider Analyst na Logicalis");
-    expect(experience.text).toContain("desde Dez/2025");
+    expect(about.text).toContain("Desenvolvedor e Engenheiro de Software");
+    expect(experience.text).toContain("de Dez/2025 a Nov/2026");
     expect(education.text).toContain("4 certificações");
     expect(education.text).toContain("2028");
   });

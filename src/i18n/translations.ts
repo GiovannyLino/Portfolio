@@ -18,7 +18,7 @@ export type Translations = {
   };
   hero: { greeting: string; name: string; viewWork: string; getInTouch: string; scrollDown: string; localTime: string };
   sections: Record<SectionId, string>;
-  about: { recentTech: string; currentRole: string; location: string; education: string; languages: string };
+  about: { recentTech: string; latestRole: string; location: string; education: string; languages: string };
   experience: { technologies: string };
   projects: { other: string; internal: string; sourceCode: string; liveDemo: string; problem: string; solution: string };
   education: { degrees: string; certifications: string };
@@ -66,7 +66,7 @@ export const translations = {
     },
     about: {
       recentTech: "Technologies I've been working with recently:",
-      currentRole: "Current role",
+      latestRole: "Latest role",
       location: "Location",
       education: "Education",
       languages: "Languages",
@@ -139,7 +139,7 @@ export const translations = {
     },
     about: {
       recentTech: "Tecnologias com que tenho trabalhado recentemente:",
-      currentRole: "Cargo atual",
+      latestRole: "Último cargo",
       location: "Localização",
       education: "Formação",
       languages: "Idiomas",
@@ -212,7 +212,7 @@ export const translations = {
     },
     about: {
       recentTech: "Tecnologías con las que he trabajado recientemente:",
-      currentRole: "Cargo actual",
+      latestRole: "Último cargo",
       location: "Ubicación",
       education: "Formación",
       languages: "Idiomas",

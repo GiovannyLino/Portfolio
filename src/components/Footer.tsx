@@ -1,5 +1,5 @@
 import { ArrowUp } from "lucide-react";
-import { currentPosition, profile } from "@/data/knowledge";
+import { profile } from "@/data/knowledge";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { SECTION_IDS } from "@/lib/sections";
 import { cn } from "@/lib/utils";
@@ -43,7 +43,7 @@ const Footer = () => {
             <figcaption>
               <span className={cn("display", styles.name)}>{profile.name}</span>
               <span className="label">
-                {currentPosition.role[language]} · {currentPosition.company}
+                {profile.headline[language].split(" | ")[0]}
               </span>
             </figcaption>
           </Reveal>

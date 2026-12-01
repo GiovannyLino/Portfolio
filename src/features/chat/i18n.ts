@@ -66,7 +66,7 @@ export const chatCopy = {
       webSearch: "consultando a Wikipedia…",
     },
     starterTitle: "Sugestões para começar",
-    starters: ["O que ele faz na Logicalis?", "Mostre os projetos de automação", "Quais certificações ele tem?", "Ele trabalha com IA e LLMs?"],
+    starters: ["Com quais linguagens ele programa?", "Mostre os projetos de automação", "Quais certificações ele tem?", "Ele trabalha com IA e LLMs?"],
     errors: {
       invalid_request: "Não consegui entender essa mensagem.",
       forbidden_origin: "Este chat só funciona no site do Giovanny.",
@@ -124,7 +124,7 @@ export const chatCopy = {
     },
     starterTitle: "Ideas to start",
     starters: [
-      "What does he do at Logicalis?",
+      "Which programming languages does he use?",
       "Show me his automation projects",
       "Which certifications does he have?",
       "Does he work with AI and LLMs?",
@@ -186,7 +186,7 @@ export const chatCopy = {
     },
     starterTitle: "Ideas para empezar",
     starters: [
-      "¿Qué hace en Logicalis?",
+      "¿Con qué lenguajes programa?",
       "Muéstrame sus proyectos de automatización",
       "¿Qué certificaciones tiene?",
       "¿Trabaja con IA y LLMs?",
