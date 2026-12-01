@@ -19,8 +19,8 @@ export const getSkill = (id: string): Skill | undefined => skillIndex.get(id);
 export const getProject = (id: string): Project | undefined => projectIndex.get(id);
 export const getExperience = (id: string): Experience | undefined => experienceIndex.get(id);
 
-/** Most recent position first, as listed in the CV. */
-export const currentPosition: Experience = allExperience[0];
+/** Most recent position (the CV lists them newest first). */
+export const latestPosition: Experience = allExperience[0];
 
 export const featuredProjects = allProjects.filter((project) => project.featured);
 export const otherProjects = allProjects.filter((project) => !project.featured);

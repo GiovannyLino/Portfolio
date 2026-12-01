@@ -180,9 +180,9 @@ describe("contact intent", () => {
 
 describe("fallbackSuggestions", () => {
   it("skips questions the visitor already asked", () => {
-    const asked: ChatMessage[] = [{ role: "user", content: "o que ele faz na logicalis?" }];
+    const asked: ChatMessage[] = [{ role: "user", content: "com quais linguagens ele programa?" }];
     const items = fallbackSuggestions("pt", asked);
     expect(items).toHaveLength(3);
-    expect(items).not.toContain("O que ele faz na Logicalis?");
+    expect(items).not.toContain("Com quais linguagens ele programa?");
   });
 });

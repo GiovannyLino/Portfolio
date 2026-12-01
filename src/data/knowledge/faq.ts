@@ -4,7 +4,7 @@ import { certifications, education } from "./education.js";
 import { profile } from "./profile.js";
 import { allExperience, featuredProjects } from "./queries.js";
 import type { FaqEntry, Language, Localized } from "./types.js";
-import { formatPeriod, formatYearMonth, localize } from "./utils.js";
+import { formatPeriod, localize } from "./utils.js";
 
 const perLanguage = (build: (lang: Language) => string): Localized => ({
   en: build("en"),
@@ -12,7 +12,7 @@ const perLanguage = (build: (lang: Language) => string): Localized => ({
   es: build("es"),
 });
 
-const [current, previous] = allExperience;
+const [latest, previous] = allExperience;
 const [degree, technical] = education;
 
 export const faq = [
@@ -20,24 +20,39 @@ export const faq = [
     id: "who",
     question: { en: "Who is Giovanny?", pt: "Quem é o Giovanny?", es: "¿Quién es Giovanny?" },
     answer: {
-      en: `Giovanny Lino is a ${current.role.en} at ${current.company} and a Computer Science student at USCS. He works with infrastructure automation, observability and the support of mission-critical telecom carrier environments.`,
-      pt: `Giovanny Lino é ${current.role.pt} na ${current.company} e estudante de Ciência da Computação na USCS. Ele atua com automação de infraestrutura, observabilidade e sustentação de ambientes críticos de operadoras de telecomunicações.`,
-      es: `Giovanny Lino es ${current.role.es} en ${current.company} y estudiante de Ciencias de la Computación en la USCS. Trabaja con automatización de infraestructura, observabilidad y soporte de entornos críticos de operadoras de telecomunicaciones.`,
+      en: `Giovanny Lino is a developer and software engineer and a Computer Science student at USCS. He codes in Python, TypeScript/JavaScript, Node.js, Java and SQL and works on infrastructure automation, DevOps/SRE and AI. Most recently he was a ${latest.role.en} at ${latest.company}, supporting mission-critical telecom carrier environments.`,
+      pt: `Giovanny Lino é desenvolvedor e engenheiro de software e estudante de Ciência da Computação na USCS. Ele programa em Python, TypeScript/JavaScript, Node.js, Java e SQL e atua com automação de infraestrutura, DevOps/SRE e IA. Sua experiência mais recente foi como ${latest.role.pt} na ${latest.company}, sustentando ambientes críticos de operadoras de telecomunicações.`,
+      es: `Giovanny Lino es desarrollador e ingeniero de software y estudiante de Ciencias de la Computación en la USCS. Programa en Python, TypeScript/JavaScript, Node.js, Java y SQL y trabaja con automatización de infraestructura, DevOps/SRE e IA. Su experiencia más reciente fue como ${latest.role.es} en ${latest.company}, dando soporte a entornos críticos de operadoras de telecomunicaciones.`,
     },
     keywords: ["who", "quem", "quien", "about", "sobre", "perfil", "profile", "summary", "resumo", "resumen"],
     section: "about",
   },
   {
-    id: "current-role",
+    id: "programming",
     question: {
-      en: `What does he do at ${current.company}?`,
-      pt: `O que ele faz na ${current.company}?`,
-      es: `¿Qué hace en ${current.company}?`,
+      en: "Which programming languages does he use?",
+      pt: "Com quais linguagens ele programa?",
+      es: "¿Con qué lenguajes programa?",
     },
     answer: {
-      en: `Since ${formatYearMonth(current.period.start, "en")} he has been a ${current.role.en}, supporting telecom carrier environments: availability, performance and SLA compliance, automation with Ansible and Python, REST API integrations, monitoring and L2/L3 incident troubleshooting following ITIL. Before that he was a ${previous.role.en} (${formatPeriod(previous.period, "en")}).`,
-      pt: `Desde ${formatYearMonth(current.period.start, "pt")} ele é ${current.role.pt}, sustentando ambientes de operadoras de telecomunicações: disponibilidade, desempenho e SLA, automação com Ansible e Python, integrações via APIs REST, monitoramento e troubleshooting de incidentes N2/N3 seguindo ITIL. Antes, foi ${previous.role.pt} (${formatPeriod(previous.period, "pt")}).`,
-      es: `Desde ${formatYearMonth(current.period.start, "es")} es ${current.role.es}, dando soporte a entornos de operadoras de telecomunicaciones: disponibilidad, rendimiento y SLA, automatización con Ansible y Python, integraciones vía APIs REST, monitoreo y troubleshooting de incidentes N2/N3 según ITIL. Antes fue ${previous.role.es} (${formatPeriod(previous.period, "es")}).`,
+      en: "He codes in Python, TypeScript/JavaScript, Node.js, Java and SQL, with React, Angular and Spring Boot on the web side. He applies software engineering practices day to day: typed code, automated tests, Git and code review, and layered architecture, in REST APIs, web applications, automation and internal tooling. This portfolio and Gio.AI are examples.",
+      pt: "Ele programa em Python, TypeScript/JavaScript, Node.js, Java e SQL, com React, Angular e Spring Boot no desenvolvimento web. Aplica práticas de engenharia de software no dia a dia: código tipado, testes automatizados, Git e code review e arquitetura em camadas, em APIs REST, aplicações web, automações e ferramentas internas. Este portfólio e o Gio.AI são exemplos.",
+      es: "Programa en Python, TypeScript/JavaScript, Node.js, Java y SQL, con React, Angular y Spring Boot en el desarrollo web. Aplica prácticas de ingeniería de software en el día a día: código tipado, pruebas automatizadas, Git y code review y arquitectura en capas, en APIs REST, aplicaciones web, automatizaciones y herramientas internas. Este portafolio y Gio.AI son ejemplos.",
+    },
+    keywords: ["programming", "programação", "programacion", "programa", "code", "código", "codigo", "developer", "desenvolvedor", "desarrollador", "software", "engineer", "engenheiro", "ingeniero", "language", "languages", "linguagem", "linguagens", "lenguaje", "lenguajes", "python", "typescript", "javascript", "java"],
+    section: "skills",
+  },
+  {
+    id: "logicalis",
+    question: {
+      en: `What did he do at ${latest.company}?`,
+      pt: `O que ele fez na ${latest.company}?`,
+      es: `¿Qué hizo en ${latest.company}?`,
+    },
+    answer: {
+      en: `He was a ${previous.role.en} (${formatPeriod(previous.period, "en")}), building network automation with Ansible and NetBox, and then a ${latest.role.en} (${formatPeriod(latest.period, "en")}), supporting telecom carrier environments: availability, performance and SLA compliance, automation with Ansible and Python, REST API integrations, monitoring and L2/L3 incident troubleshooting following ITIL.`,
+      pt: `Ele foi ${previous.role.pt} (${formatPeriod(previous.period, "pt")}), construindo automações de rede com Ansible e NetBox, e depois ${latest.role.pt} (${formatPeriod(latest.period, "pt")}), sustentando ambientes de operadoras de telecomunicações: disponibilidade, desempenho e SLA, automação com Ansible e Python, integrações via APIs REST, monitoramento e troubleshooting de incidentes N2/N3 seguindo ITIL.`,
+      es: `Fue ${previous.role.es} (${formatPeriod(previous.period, "es")}), construyendo automatizaciones de red con Ansible y NetBox, y luego ${latest.role.es} (${formatPeriod(latest.period, "es")}), dando soporte a entornos de operadoras de telecomunicaciones: disponibilidad, rendimiento y SLA, automatización con Ansible y Python, integraciones vía APIs REST, monitoreo y troubleshooting de incidentes N2/N3 según ITIL.`,
     },
     keywords: ["logicalis", "job", "work", "trabalho", "trabajo", "role", "cargo", "puesto", "experience", "experiencia", "analyst", "analista"],
     section: "experience",

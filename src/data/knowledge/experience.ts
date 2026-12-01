@@ -7,7 +7,7 @@ export const experience = [
     company: "Logicalis",
     role: { en: "Service Provider Analyst", pt: "Service Provider Analyst", es: "Service Provider Analyst" },
     location: { en: "São Paulo, SP, Brazil", pt: "São Paulo, SP", es: "São Paulo, SP, Brasil" },
-    period: { start: "2026-09", end: null },
+    period: { start: "2026-09", end: "2026-11" },
     highlights: {
       en: [
         "Support and operation of Service Provider customer environments (telecom carriers), accountable for availability, performance and SLA compliance.",
