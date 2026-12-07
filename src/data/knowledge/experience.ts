@@ -12,7 +12,6 @@ export const experience = [
       en: [
         "Support and operation of Service Provider customer environments (telecom carriers), accountable for availability, performance and SLA compliance.",
         "Automation of operational and provisioning tasks with Ansible and Python scripting, applying Infrastructure as Code and configuration standardization.",
-        "Level 2 and 3 incident troubleshooting; incident, problem and change management following ITIL best practices, including post-mortems and action plans.",
         "System and platform integration through REST APIs, Python scripting and operational data processing routines.",
         "Use of containers (Docker and Podman) to package and run internal automation and data collection tooling.",
         "End-to-end monitoring and observability with Splunk and ThousandEyes: dashboards, alerting, event correlation and root cause analysis (RCA).",
@@ -21,7 +20,6 @@ export const experience = [
       pt: [
         "Sustentação e operação de ambientes de clientes Service Provider (operadoras de telecomunicações), com responsabilidade sobre disponibilidade, desempenho e cumprimento de SLA.",
         "Automação de tarefas operacionais e de provisionamento com Ansible e scripts em Python, aplicando Infrastructure as Code e padronização de configurações.",
-        "Troubleshooting de incidentes de nível 2 e 3; gestão de incidentes, problemas e mudanças seguindo boas práticas ITIL, com elaboração de post-mortems e planos de ação.",
         "Integração entre sistemas e plataformas via APIs REST, scripts em Python e rotinas de tratamento de dados operacionais.",
         "Uso de containers (Docker e Podman) para empacotamento e execução de ferramentas internas de automação e coleta de dados.",
         "Monitoramento e observabilidade fim a fim com Splunk e ThousandEyes: criação de dashboards, alertas, correlação de eventos e análise de causa raiz (RCA).",
@@ -30,7 +28,6 @@ export const experience = [
       es: [
         "Soporte y operación de entornos de clientes Service Provider (operadoras de telecomunicaciones), con responsabilidad sobre disponibilidad, rendimiento y cumplimiento de SLA.",
         "Automatización de tareas operativas y de aprovisionamiento con Ansible y scripts en Python, aplicando Infraestructura como Código y estandarización de configuraciones.",
-        "Troubleshooting de incidentes de nivel 2 y 3; gestión de incidentes, problemas y cambios según las buenas prácticas de ITIL, con post-mortems y planes de acción.",
         "Integración entre sistemas y plataformas mediante APIs REST, scripts en Python y rutinas de tratamiento de datos operativos.",
         "Uso de contenedores (Docker y Podman) para empaquetar y ejecutar herramientas internas de automatización y recolección de datos.",
         "Monitoreo y observabilidad de extremo a extremo con Splunk y ThousandEyes: dashboards, alertas, correlación de eventos y análisis de causa raíz (RCA).",
@@ -44,7 +41,6 @@ export const experience = [
       "rest-apis",
       "docker",
       "podman",
-      "itil",
       "rca",
       "splunk",
       "thousandeyes",
@@ -69,7 +65,6 @@ export const experience = [
         "Deployed virtualized labs (PNETLab and Containerlab) to validate automation before applying it in production.",
         "Migrated a corporate dashboard to AWS Aurora PostgreSQL with secure access over a WireGuard VPN and a data access layer that replaced manual Excel-based processes.",
         "Created dashboards, searches and alerts in Splunk and ThousandEyes for observability of distributed telecom customer services.",
-        "Fixed a data ingestion pipeline (Power Query/Power BI) that silently dropped Splunk records due to ISO 8601 timestamp parsing failures, restoring report integrity.",
         "Supported APIs, relational databases and virtualized test and staging environments.",
       ],
       pt: [
@@ -78,7 +73,6 @@ export const experience = [
         "Implantação de laboratórios virtualizados (PNETLab e Containerlab) para validação de automações antes da aplicação em produção.",
         "Migração de dashboard corporativo para AWS Aurora PostgreSQL, com acesso seguro via VPN WireGuard e camada de acesso a dados que substituiu processos manuais em Excel.",
         "Criação de dashboards, buscas e alertas em Splunk e ThousandEyes para observabilidade de serviços distribuídos de clientes telecom.",
-        "Correção de pipeline de ingestão de dados (Power Query/Power BI) que descartava registros do Splunk por falha de parsing de timestamps ISO 8601, restabelecendo a integridade dos relatórios.",
         "Suporte a APIs, bancos de dados relacionais e ambientes virtualizados de teste e homologação.",
       ],
       es: [
@@ -87,7 +81,6 @@ export const experience = [
         "Implementación de laboratorios virtualizados (PNETLab y Containerlab) para validar automatizaciones antes de aplicarlas en producción.",
         "Migración de un dashboard corporativo a AWS Aurora PostgreSQL, con acceso seguro vía VPN WireGuard y una capa de acceso a datos que reemplazó procesos manuales en Excel.",
         "Creación de dashboards, búsquedas y alertas en Splunk y ThousandEyes para la observabilidad de servicios distribuidos de clientes telecom.",
-        "Corrección de un pipeline de ingesta de datos (Power Query/Power BI) que descartaba registros de Splunk por fallas de parsing de timestamps ISO 8601, restableciendo la integridad de los reportes.",
         "Soporte a APIs, bases de datos relacionales y entornos virtualizados de prueba y homologación.",
       ],
     },

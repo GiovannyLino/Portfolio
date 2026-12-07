@@ -40,8 +40,8 @@ describe("searchPortfolio", () => {
   });
 
   it("picks the highlight that best matches the query as snippet", () => {
-    const hit = searchPortfolio("iso 8601 timestamps power bi", "en").find((h) => h.kind === "experience");
-    expect(hit?.snippet).toContain("ISO 8601");
+    const hit = searchPortfolio("aurora postgresql wireguard vpn", "en").find((h) => h.kind === "experience");
+    expect(hit?.snippet).toContain("WireGuard");
   });
 
   it("returns nothing for empty or stopword-only queries", () => {

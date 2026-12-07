@@ -34,7 +34,7 @@ export function buildTour(lang: Language): TourStop[] {
   const text = {
     pt: {
       about: `Este é o Giovanny: **${headlineRole}** e estudante de Ciência da Computação na USCS. Ele programa em **Python, TypeScript, Java e SQL** e trabalha com automação de infraestrutura, DevOps e IA.`,
-      experience: `Na ${company}, de ${since} a ${until}, começou como estagiário e chegou a ${role}. Lá fez automação com **Ansible e Python**, integrações via APIs REST e tratou incidentes N2/N3 seguindo ITIL.`,
+      experience: `Na ${company}, de ${since} a ${until}, começou como estagiário e chegou a ${role}. Lá fez automação com **Ansible e Python**, integrações via APIs REST e monitoramento com Splunk.`,
       projects: `Um destaque sou eu mesmo: o **Gio.AI** é um agente com **LLM e tool calling** que o Giovanny construiu. Eu busco no conteúdo do portfólio e movo a página enquanto respondo.`,
       skills: `As competências vão de **IA e LLMs** a cloud (AWS), containers (Docker, Podman) e Infrastructure as Code (Ansible, Terraform). Dica: clique numa tecnologia para me perguntar onde ele a usou.`,
       education: `Ele tem ${certCount} certificações, entre elas a **${certName}**, e cursa Ciência da Computação na USCS, com conclusão prevista para ${graduation}.`,
@@ -42,7 +42,7 @@ export function buildTour(lang: Language): TourStop[] {
     },
     en: {
       about: `Meet Giovanny: **${headlineRole}** and a Computer Science student at USCS. He codes in **Python, TypeScript, Java and SQL** and works on infrastructure automation, DevOps and AI.`,
-      experience: `At ${company}, from ${since} to ${until}, he started as an intern and became a ${role}. There he built automation with **Ansible and Python**, REST API integrations and handled L2/L3 incidents following ITIL.`,
+      experience: `At ${company}, from ${since} to ${until}, he started as an intern and became a ${role}. There he built automation with **Ansible and Python**, REST API integrations and monitoring with Splunk.`,
       projects: `One highlight is me: **Gio.AI** is an agent with an **LLM and tool calling** that Giovanny built. I search the portfolio's content and move the page while I answer.`,
       skills: `His skills range from **AI and LLMs** to cloud (AWS), containers (Docker, Podman) and Infrastructure as Code (Ansible, Terraform). Tip: click any technology to ask me where he used it.`,
       education: `He holds ${certCount} certifications, including **${certName}**, and is studying Computer Science at USCS, expected to finish in ${graduation}.`,
@@ -50,7 +50,7 @@ export function buildTour(lang: Language): TourStop[] {
     },
     es: {
       about: `Este es Giovanny: **${headlineRole}** y estudiante de Ciencias de la Computación en la USCS. Programa en **Python, TypeScript, Java y SQL** y trabaja con automatización de infraestructura, DevOps e IA.`,
-      experience: `En ${company}, de ${since} a ${until}, empezó como pasante y llegó a ${role}. Allí hizo automatización con **Ansible y Python**, integraciones vía APIs REST y atendió incidentes N2/N3 según ITIL.`,
+      experience: `En ${company}, de ${since} a ${until}, empezó como pasante y llegó a ${role}. Allí hizo automatización con **Ansible y Python**, integraciones vía APIs REST y monitoreo con Splunk.`,
       projects: `Un destacado soy yo: **Gio.AI** es un agente con **LLM y tool calling** que Giovanny construyó. Busco en el contenido del portafolio y muevo la página mientras respondo.`,
       skills: `Sus habilidades van de **IA y LLMs** a cloud (AWS), contenedores (Docker, Podman) e Infraestructura como Código (Ansible, Terraform). Consejo: haz clic en cualquier tecnología para preguntarme dónde la usó.`,
       education: `Tiene ${certCount} certificaciones, entre ellas **${certName}**, y estudia Ciencias de la Computación en la USCS, con finalización prevista en ${graduation}.`,
